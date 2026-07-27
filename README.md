@@ -4,6 +4,9 @@ Campus Budget is a Flutter app for tracking monthly income and expenses. It
 helps students see where their money is going and how much of their monthly
 budget is left.
 
+## Demo Video
+https://youtu.be/aYJqqSfriOE
+
 ## Main Features
 
 - Add income and expense transactions
